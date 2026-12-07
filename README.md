@@ -1,54 +1,121 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Ravikumar Awachar</h1>
+<h1 align="center">Hi 👋, I'm Ravikumar Awachar</h1>
 
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+<h3 align="center">Data Analyst | Data Scientist | Data Engineer (in the making)</h3>
+
+<p align="center">
+  Turning raw data into clean pipelines, clear dashboards and decisions that matter.<br/>
+  <b>SQL · Python · Power BI · Data Cleaning · EDA · Automated Reporting</b>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Open%20to-Data%20Analyst%20Roles-brightgreen?style=for-the-badge" alt="Open to Data Analyst roles" />
+  <img src="https://img.shields.io/badge/Location-Maharashtra%2C%20India-blue?style=for-the-badge" alt="Location" />
+</p>
+
+---
 
 ## 📌 About Me
-- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
 
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <!-- <img src="https://www.gitskins.com/api/section/stats?username=ravi-the-analyst&theme=github-dark&mode=dark" alt="ravi-the-analyst's GitHub Stats" width="49%" /> -->
-  <img src="https://streak-stats.demolab.com/?user=ravi-the-analyst&theme=nightowl&hide_border=true&cache_seconds=86400" alt="ravi-the-analyst's GitHub Streak"  />
+I'm a Computer Science graduate (B.Tech, Dnyanshree Institute of Engineering and Technology, Satara – DBATU) from Satara, Maharashtra, building a career in **data analytics, data science and data engineering**.
+
+- 📊 I clean, explore and model data with **SQL** and **Python**, and turn it into dashboards in **Power BI**
+- 🔄 I build **end-to-end reporting pipelines**: SQL Server → transformation → Power BI
+- 🧪 I completed a **data science and analysis internship at Octane Cybersafe Pvt. Ltd.**, where I worked on an AI-based project (PiracyGuard AI)
+- 🔐 I also have a growing interest in **cybersecurity** and how data helps detect threats
+- 🌱 Currently sharpening **Python for problem solving / DSA** and deepening my SQL and ETL skills
+
+> 💬 *"Good analysis isn't about more charts. It's about the right question, clean data and a clear answer."*
+
+---
+
+## 🎯 What I Do
+
+| Role Focus | What I Bring |
+|---|---|
+| **Data Analyst** | SQL querying, data cleaning, EDA, KPI tracking, Power BI dashboards and storytelling with data |
+| **Data Scientist** | Python-based analysis, exploratory modeling, churn analysis, applying AI/ML concepts to real problems |
+| **Data Engineer** | Database design, ETL / reporting automation, building repeatable pipelines on SQL Server |
+
+---
+
+## 🛠️ Skills & Tools
+
+### Core Data Skills
+<p>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
 </p>
 
-<!-- <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=ravi-the-analyst&theme=github-dark&mode=dark" alt="Top Languages" />
-</p> -->
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=ravi-the-analyst&theme=github-dark&mode=dark" alt="Ravikumar Awachar's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=ravi-the-analyst&theme=github-dark&mode=dark" alt="ravi-the-analyst's Activity Graph" />
+### Analysis & Visualization
+<p>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
 </p>
 
-## 🛠️ Languages & Tools
+### Other Tools
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+</p>
 
-> ## Programming Languages
-<p align="center">  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> </p>
+**Concepts:** Data Cleaning · Exploratory Data Analysis (EDA) · Data Visualization · Joins, CTEs & Window Functions · KPI & Business Metrics · ETL & Reporting Automation · Data Modeling · Churn Analysis
 
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
+---
 
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
+## 🚀 Featured Projects
 
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
+| Project | Description | Tech |
+|---|---|---|
+| [**SQL Data Cleaning Project**](https://github.com/ravi-the-analyst/sql-data-cleaning-project) | Cleaning and standardizing a messy dataset using SQL: duplicates, nulls, formatting and consistency fixes | `SQL` |
+| [**EDA on Business Churn Data**](https://github.com/ravi-the-analyst/Exploratory-Data-Analysis-on-Business-Churn-Data) | Exploratory analysis of cleaned business data to uncover churn patterns and drivers | `SQL` `Analysis` |
+| [**D2C Fashion Brand Analysis**](https://github.com/ravi-the-analyst/D2C-Fashion-Brand-Analysis) | Business analysis of a direct-to-consumer fashion brand: performance, customers and insights | `Analysis` `Visualization` |
+| [**PiracyGuard AI**](https://github.com/ravi-the-analyst/PiracyGuard-AI) | AI-based project built during my data science internship | `Python` `AI` |
+| [**AI Chatbot**](https://github.com/ravi-the-analyst/ai-CHATBOT) | A chatbot application built with JavaScript | `JavaScript` |
 
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
+> 🔧 **In progress:** an automated sales reporting pipeline (SQL Server → Power BI). Repo coming soon.
 
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> </p>
+---
 
-## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jyotirmaybiswas.workspace@gmail.com&amp;su=Connecting%20with%20Ravikumar%20Awachar" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
+## 📊 GitHub Stats
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=ravi-the-analyst&theme=nightowl&hide_border=true&cache_seconds=86400" alt="GitHub Streak" />
+</p>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=ravi-the-analyst&theme=github-dark&mode=dark" alt="GitHub Stats" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=ravi-the-analyst&theme=github-dark&mode=dark" alt="Activity Graph" />
+</p>
 
+---
 
-<div align="center">
-  <!---->
-</div>
+## 🎓 Education
 
-<p align="center"><sub>Ravikumar Awachar</sub></p>
+**B.Tech in Computer Science & Engineering**
+Dnyanshree Institute of Engineering and Technology, Satara (DBATU, Lonere)
 
-<p align="center"><sub>Ravikumar Awachar · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+## 💼 Experience
+
+**Data Science & Analysis Intern**, Octane Cybersafe Pvt. Ltd.
+Worked on data analysis and an AI-driven project (PiracyGuard AI).
+
+---
+
+## 🔗 Let's Connect
+
+I'm actively looking for **Data Analyst** (and related data roles) as a fresher. If you have an opening or want to collaborate, feel free to reach out!
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:YOUR-EMAIL@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+<p align="center"><sub>⭐ If you like my work, drop a star on my repos!</sub></p>
