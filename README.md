@@ -7,6 +7,8 @@
   <b>SQL · Python · Power BI · Data Cleaning · EDA · Automated Reporting</b>
 </p>
 
+<p align="center"><img src="./assets/sky-main.svg" alt="Flying Pokemon" width="100%" /></p>
+
 <p align="center">
   <img src="https://img.shields.io/badge/Open%20to-Data%20Analyst%20Roles-brightgreen?style=for-the-badge" alt="Open to Data Analyst roles" />
   <img src="https://img.shields.io/badge/Location-Maharashtra%2C%20India-blue?style=for-the-badge" alt="Location" />
@@ -14,7 +16,7 @@
 
 ---
 
-## 📌 About Me
+## 📌 About Me <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/25.gif" width="75" height="69" align="right" alt="pokemon" />
 
 I'm a Computer Science graduate (B.Tech, Dnyanshree Institute of Engineering and Technology, Satara – DBATU) from Satara, Maharashtra, building a career in **data analytics, data science and data engineering**.
 
@@ -26,9 +28,11 @@ I'm a Computer Science graduate (B.Tech, Dnyanshree Institute of Engineering and
 
 > 💬 *"Good analysis isn't about more charts. It's about the right question, clean data and a clear answer."*
 
+<p align="center"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/1.gif" width="56" height="57" align="bottom" alt="pokemon" /> &nbsp; <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/4.gif" width="62" height="63" align="bottom" alt="pokemon" /> &nbsp; <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/7.gif" width="58" height="64" align="bottom" alt="pokemon" /> &nbsp; <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/25.gif" width="75" height="69" align="bottom" alt="pokemon" /></p>
+
 ---
 
-## 🎯 What I Do
+## 🎯 What I Do <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/150.gif" width="135" height="104" align="right" alt="pokemon" />
 
 | Role Focus | What I Bring |
 |---|---|
@@ -36,9 +40,11 @@ I'm a Computer Science graduate (B.Tech, Dnyanshree Institute of Engineering and
 | **Data Scientist** | Python-based analysis, exploratory modeling, churn analysis, applying AI/ML concepts to real problems |
 | **Data Engineer** | Database design, ETL / reporting automation, building repeatable pipelines on SQL Server |
 
+<p align="center"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/2.gif" width="87" height="76" align="bottom" alt="pokemon" /> &nbsp; <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/5.gif" width="104" height="84" align="bottom" alt="pokemon" /> &nbsp; <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/94.gif" width="111" height="94" align="bottom" alt="pokemon" /></p>
+
 ---
 
-## 🛠️ Skills & Tools
+## 🛠️ Skills & Tools <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/133.gif" width="69" height="70" align="right" alt="pokemon" />
 
 ### Core Data Skills
 <p>
@@ -68,9 +74,13 @@ I'm a Computer Science graduate (B.Tech, Dnyanshree Institute of Engineering and
 
 **Concepts:** Data Cleaning · Exploratory Data Analysis (EDA) · Data Visualization · Joins, CTEs & Window Functions · KPI & Business Metrics · ETL & Reporting Automation · Data Modeling · Churn Analysis
 
+<p align="center"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/37.gif" width="90" height="75" align="bottom" alt="pokemon" /> &nbsp; <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/52.gif" width="72" height="98" align="bottom" alt="pokemon" /> &nbsp; <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/54.gif" width="58" height="69" align="bottom" alt="pokemon" /> &nbsp; <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/143.gif" width="111" height="112" align="bottom" alt="pokemon" /></p>
+
 ---
 
-## 🚀 Featured Projects
+<p align="center"><img src="./assets/sky-strip-1.svg" alt="Flying Pokemon" width="100%" /></p>
+
+## 🚀 Featured Projects <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/54.gif" width="58" height="69" align="right" alt="pokemon" />
 
 | Project | Description | Tech |
 |---|---|---|
@@ -82,9 +92,12 @@ I'm a Computer Science graduate (B.Tech, Dnyanshree Institute of Engineering and
 
 > 🔧 **In progress:** an automated sales reporting pipeline (SQL Server → Power BI). Repo coming soon.
 
+<p align="center"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/66.gif" width="75" height="75" align="bottom" alt="pokemon" /> &nbsp; <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/74.gif" width="92" height="68" align="bottom" alt="pokemon" /> &nbsp; <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/95.gif" width="111" height="111" align="bottom" alt="pokemon" /></p>
+
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Stats <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/94.gif" width="111" height="94" align="right" alt="pokemon" />
+
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=ravi-the-analyst&theme=nightowl&hide_border=true&cache_seconds=86400" alt="GitHub Streak" />
 </p>
@@ -95,21 +108,31 @@ I'm a Computer Science graduate (B.Tech, Dnyanshree Institute of Engineering and
   <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=ravi-the-analyst&theme=github-dark&mode=dark" alt="Activity Graph" />
 </p>
 
+<p align="center"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/58.gif" width="84" height="74" align="bottom" alt="pokemon" /> &nbsp; <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/131.gif" width="102" height="108" align="bottom" alt="pokemon" /> &nbsp; <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/151.gif" width="116" height="80" align="bottom" alt="pokemon" /></p>
+
 ---
 
-## 🎓 Education
+## 🎓 Education <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/1.gif" width="56" height="57" align="right" alt="pokemon" />
 
 **B.Tech in Computer Science & Engineering**
 Dnyanshree Institute of Engineering and Technology, Satara (DBATU, Lonere)
 
-## 💼 Experience
+<p align="center"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/79.gif" width="98" height="81" align="bottom" alt="pokemon" /> &nbsp; <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/7.gif" width="58" height="64" align="bottom" alt="pokemon" /> &nbsp; <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/39.gif" width="70" height="69" align="bottom" alt="pokemon" /></p>
+
+---
+
+## 💼 Experience <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/7.gif" width="58" height="64" align="right" alt="pokemon" />
 
 **Data Science & Analysis Intern**, Octane Cybersafe Pvt. Ltd.
 Worked on data analysis and an AI-driven project (PiracyGuard AI).
 
+<p align="center"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/5.gif" width="104" height="84" align="bottom" alt="pokemon" /> &nbsp; <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/25.gif" width="75" height="69" align="bottom" alt="pokemon" /> &nbsp; <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/2.gif" width="87" height="76" align="bottom" alt="pokemon" /></p>
+
 ---
 
-## 🔗 Let's Connect
+<p align="center"><img src="./assets/sky-strip-2.svg" alt="Flying Pokemon" width="100%" /></p>
+
+## 🔗 Let's Connect <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/39.gif" width="70" height="69" align="right" alt="pokemon" />
 
 I'm actively looking for **Data Analyst** (and related data roles) as a fresher. If you have an opening or want to collaborate, feel free to reach out!
 
@@ -117,5 +140,7 @@ I'm actively looking for **Data Analyst** (and related data roles) as a fresher.
   <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:YOUR-EMAIL@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
+
+<p align="center"><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/25.gif" width="75" height="69" align="bottom" alt="pokemon" /> &nbsp; <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/133.gif" width="69" height="70" align="bottom" alt="pokemon" /> &nbsp; <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/143.gif" width="111" height="112" align="bottom" alt="pokemon" /> &nbsp; <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/150.gif" width="135" height="104" align="bottom" alt="pokemon" /> &nbsp; <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/94.gif" width="111" height="94" align="bottom" alt="pokemon" /></p>
 
 <p align="center"><sub>⭐ If you like my work, drop a star on my repos!</sub></p>
