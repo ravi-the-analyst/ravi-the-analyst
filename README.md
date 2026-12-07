@@ -11,7 +11,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Open%20to-Data%20Analyst%20Roles-brightgreen?style=for-the-badge" alt="Open to Data Analyst roles" />
-  <img src="https://img.shields.io/badge/Location-Maharashtra%2C%20India-blue?style=for-the-badge" alt="Location" />
+  <img src="https://img.shields.io/badge/Location-India-blue?style=for-the-badge" alt="Location" />
 </p>
 
 ---
